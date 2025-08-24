@@ -1,0 +1,46 @@
+# Audio-PDF Synchronization Tool - Usage Guide
+
+## How to Use
+
+1. **Select Files**:
+   - Click "Browse" next to "PDF File" to select your PDF document
+   - Click "Browse" next to "Audio File" to select your audio file (MP3, WAV, etc.)
+   - Choose where to save the output MP4 video
+
+2. **Choose Highlight Color**:
+   - Select from predefined colors or choose a custom color
+   - The selected color will highlight text as the audio plays
+
+3. **Start Processing**:
+   - Click "Start Processing" to begin
+   - The application will:
+     * Extract text from the PDF
+     * Transcribe the audio file
+     * Align audio with PDF text
+     * Create a synchronized MP4 video
+
+4. **Preview and Playback**:
+   - After processing, use the playback controls to preview
+   - Adjust playback speed as needed
+   - See real-time highlighting synchronized with audio
+
+## Supported File Formats
+
+**PDF Files**: .pdf
+**Audio Files**: .wav, .mp3, .m4a, .ogg, .flac
+**Output**: .mp4 video
+
+## Tips for Best Results
+
+- Use clear, high-quality audio recordings
+- Ensure PDF text is searchable (not scanned images)
+- Audio should match the PDF content as closely as possible
+- Avoid background noise in audio files
+
+## Troubleshooting
+
+If you encounter issues:
+1. Check that all files are accessible
+2. Ensure sufficient disk space for processing
+3. Try using simpler PDF files for testing
+4. Check the status log for detailed error messages

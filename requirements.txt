@@ -1,0 +1,35 @@
+# Core libraries for PDF processing (Python 3.13 compatible)
+PyMuPDF>=1.24.0
+
+# Audio processing and speech recognition (Python 3.13 compatible)
+# Note: Using alternative for SpeechRecognition due to Python 3.13 aifc issue
+pydub>=0.25.1
+librosa>=0.10.1
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.11.0
+
+# Alternative speech recognition libraries
+openai-whisper>=20231117
+
+# GUI framework
+customtkinter>=5.2.0
+Pillow>=10.0.0
+tkinter
+
+# Video processing and creation
+opencv-python>=4.8.0
+imageio[ffmpeg]>=2.31.0
+moviepy>=1.0.3
+ffmpeg-python>=0.2.0
+
+# Text processing and similarity
+nltk>=3.8.1
+fuzzywuzzy[speedup]>=0.18.0
+
+# Math and data processing
+matplotlib>=3.7.0
+
+# Additional utilities
+requests>=2.31.0
+threading-utils>=0.2.0
